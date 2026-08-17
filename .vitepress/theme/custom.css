@@ -1,0 +1,90 @@
+/* Sidebar progress widget */
+.vp-progress-widget {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+.vp-progress-label {
+  margin-bottom: 6px;
+}
+
+.vp-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+  overflow: hidden;
+}
+
+.vp-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--vp-c-brand-1);
+  transition: width 0.3s ease;
+}
+
+/* Completion toggles on content headings */
+.vp-doc h2,
+.vp-doc h3 {
+  position: relative;
+}
+
+.vp-doc h2.completed,
+.vp-doc h3.completed {
+  opacity: 0.65;
+}
+
+.vp-progress-toggle {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vp-doc h2:hover .vp-progress-toggle,
+.vp-doc h3:hover .vp-progress-toggle,
+.vp-progress-toggle:focus-visible {
+  opacity: 1;
+}
+
+.vp-progress-toggle.checked {
+  opacity: 1;
+  background: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+}
+
+.vp-progress-toggle.checked::after {
+  content: '\2713';
+  color: var(--vp-c-white);
+  font-size: 13px;
+  line-height: 1;
+}
+
+/* Collapsible instructor notes */
+details.instructor-notes {
+  margin: 24px 0;
+  padding: 12px 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+}
+
+details.instructor-notes summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  user-select: none;
+}
