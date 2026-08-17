@@ -13,6 +13,9 @@ preview.log
 .playwright-mcp/
 .omo/evidence/
 
+# Agent-internal continuation state
+.omo/run-continuation/
+
 # OS/editor noise
 .DS_Store
 Thumbs.db
