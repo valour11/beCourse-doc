@@ -28,7 +28,9 @@ export default defineConfig({
       { text: 'Module 7 — Databases Part 2: PostgreSQL', link: '/module-7-postgresql' },
       { text: 'Module 8 — Moving to Fastify', link: '/module-8-fastify' },
       { text: 'Module 9 — Testing & Debugging', link: '/module-9-testing-debugging' },
-      { text: 'Module 10 — Deployment & DevOps', link: '/module-10-deployment' }
+      { text: 'Module 10 — Deployment & DevOps', link: '/module-10-deployment' },
+      { text: 'Module 11 — Real-Time & Advanced Topics', link: '/module-11-realtime-advanced' },
+      { text: 'Module 12 — Capstone Project', link: '/module-12-capstone' }
     ]
   }
 })
